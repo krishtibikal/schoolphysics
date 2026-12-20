@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14"><defs><marker id="r" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker><marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f6fb2"/></marker><marker id="k" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs><rect width="600" height="360" fill="#fff"/><g fill="#222"><text x="300" y="24" text-anchor="middle" font-size="16" font-weight="bold">Finite line charge: field at distance a</text></g>
+<line x1="120" y1="80" x2="120" y2="300" stroke="#222" stroke-width="6"/>
+<line x1="120" y1="190" x2="400" y2="190" stroke="#888" stroke-dasharray="5 4"/>
+<circle cx="400" cy="190" r="5" fill="#222"/>
+<line x1="120" y1="80" x2="400" y2="190" stroke="#222"/><line x1="120" y1="300" x2="400" y2="190" stroke="#222"/>
+<line x1="120" y1="140" x2="400" y2="190" stroke="#c0392b" stroke-width="1.5"/>
+<line x1="400" y1="190" x2="500" y2="190" stroke="#222" stroke-width="3" marker-end="url(#k)"/>
+<g fill="#222"><text x="255" y="212">a</text><text x="405" y="170">P</text><text x="505" y="195">E&#8869;</text>
+<text x="340" y="176">&#952;&#8322;</text><text x="340" y="217">&#952;&#8321;</text><text x="30" y="140">dq = &#955;dx</text><text x="60" y="195">0</text><text x="150" y="132" fill="#c0392b">dE</text></g>
+<text x="300" y="332" text-anchor="middle" fill="#222">E&#8869; = k&#955;(sin&#952;&#8321;+sin&#952;&#8322;)/a ;  infinite rod: &#952;&#8321;=&#952;&#8322;=90&#176; gives 2k&#955;/a</text></svg>

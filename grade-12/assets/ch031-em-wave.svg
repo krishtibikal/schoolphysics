@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker>
+<marker id="b" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#1f6fb2"/></marker>
+<marker id="c" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#c0392b"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<line x1="40" y1="200" x2="580" y2="200" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="560" y="222">x (propagation)</text>
+<path d="M60,200 C90,90 120,90 150,200 C180,310 210,310 240,200 C270,90 300,90 330,200 C360,310 390,310 420,200 C450,90 480,90 510,200" fill="none" stroke="#1f6fb2" stroke-width="2.5"/>
+<path d="M60,200 C90,235 120,235 150,200 C180,165 210,165 240,200 C270,235 300,235 330,200 C360,165 390,165 420,200 C450,235 480,235 510,200" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="2,0"/>
+<g stroke="#1f6fb2" stroke-width="1.8" marker-end="url(#b)">
+<line x1="105" y1="200" x2="105" y2="116"/><line x1="195" y1="200" x2="195" y2="284"/>
+<line x1="285" y1="200" x2="285" y2="116"/><line x1="375" y1="200" x2="375" y2="284"/>
+</g>
+<g stroke="#c0392b" stroke-width="1.8" marker-end="url(#c)">
+<line x1="105" y1="200" x2="125" y2="226"/><line x1="195" y1="200" x2="175" y2="174"/>
+<line x1="285" y1="200" x2="305" y2="226"/><line x1="375" y1="200" x2="355" y2="174"/>
+</g>
+<text x="60" y="60" fill="#1f6fb2" font-size="15">E (in the xy-plane, vertical)</text>
+<text x="60" y="82" fill="#c0392b" font-size="15">B (in the xz-plane, drawn obliquely out of / into page)</text>
+<text x="300" y="340" text-anchor="middle">E ⟂ B ⟂ direction of travel;  E = cB;  E and B in phase;  S ∥ E × B</text>
+<line x1="150" y1="320" x2="240" y2="320" stroke="#222" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="160" y="312">λ</text>
+</svg>

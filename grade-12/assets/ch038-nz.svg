@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs>
+<line x1="70" y1="320" x2="570" y2="320" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/><line x1="70" y1="320" x2="70" y2="25" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="420" y="345" fill="#222">neutron number N</text><text x="76" y="22" fill="#222">proton number Z</text>
+<line x1="70" y1="320" x2="330" y2="60" stroke="#999" stroke-dasharray="5,4"/><text x="250" y="105" fill="#777">N = Z</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="12" opacity="0.35" points="70,320 130,255 190,200 250,155 310,110 370,75 430,50"/>
+<polyline fill="none" stroke="#222" stroke-width="2" points="70,320 130,262 190,208 250,163 310,120 370,85 430,58"/>
+<text x="340" y="150" fill="#1f6fb2">valley of stability</text>
+<text x="85" y="135" fill="#c0392b">proton-rich: β⁺ / electron capture</text>
+<text x="380" y="270" fill="#c0392b">neutron-rich: β⁻ decay</text>
+<text x="160" y="40" fill="#c0392b">heavy: α decay, fission</text>
+<line x1="420" y1="245" x2="385" y2="212" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/><line x1="120" y1="150" x2="150" y2="190" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+</svg>

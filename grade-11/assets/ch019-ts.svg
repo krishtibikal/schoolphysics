@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" font-family="Helvetica, Arial, sans-serif" font-size="14"><defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker><marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker><marker id="c" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f6fb2"/></marker></defs><rect width="600" height="360" fill="#fff"/><line x1="70" y1="310" x2="70" y2="45" stroke="#222" stroke-width="2" marker-end="url(#a)"/><line x1="70" y1="310" x2="560" y2="310" stroke="#222" stroke-width="2" marker-end="url(#a)"/><text x="50" y="55" fill="#222">T</text><text x="555" y="335" fill="#222">S</text><rect x="150" y="100" width="260" height="130" fill="#e8f1fa" stroke="none"/>
+<path d="M150,100 L410,100 L410,230 L150,230 z" stroke="#222" stroke-width="3" fill="none"/>
+<path d="M150,100 L410,100" stroke="#c0392b" stroke-width="3" marker-end="url(#b)"/>
+<path d="M410,100 L410,230" stroke="#222" stroke-width="3" marker-end="url(#a)"/>
+<path d="M410,230 L150,230" stroke="#1f6fb2" stroke-width="3" marker-end="url(#c)"/>
+<path d="M150,230 L150,100" stroke="#222" stroke-width="3" marker-end="url(#a)"/>
+<text x="420" y="105" fill="#c0392b">T_h</text><text x="420" y="240" fill="#1f6fb2">T_c</text>
+<text x="280" y="170" text-anchor="middle" fill="#222">area = net work W</text>
+<text x="150" y="330" text-anchor="middle" fill="#222">S1</text><text x="410" y="330" text-anchor="middle" fill="#222">S2</text><text x="300" y="24" text-anchor="middle" font-weight="bold" fill="#222">Carnot cycle on a T–S diagram</text></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<rect width="600" height="360" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker></defs>
+<text x="20" y="25" fill="#222">Transverse wave on a string (displacement &#8869; propagation)</text>
+<line x1="30" y1="90" x2="570" y2="90" stroke="#999" stroke-dasharray="4 4"/>
+<path d="M30,90 C75,30 120,30 165,90 C210,150 255,150 300,90 C345,30 390,30 435,90 C480,150 525,150 570,90" fill="none" stroke="#1f6fb2" stroke-width="2.5"/>
+<line x1="400" y1="145" x2="500" y2="145" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<text x="400" y="168" fill="#c0392b">velocity v</text>
+<line x1="210" y1="60" x2="300" y2="60" stroke="#222" marker-end="url(#a)" display="none"/>
+<text x="95" y="55" fill="#222">&#955;</text>
+<line x1="75" y1="48" x2="210" y2="48" stroke="#222"/>
+<text x="20" y="205" fill="#222">Longitudinal wave (compressions and rarefactions)</text>
+<g stroke="#1f6fb2" stroke-width="2">
+<line x1="40" y1="230" x2="40" y2="310"/><line x1="60" y1="230" x2="60" y2="310"/><line x1="76" y1="230" x2="76" y2="310"/><line x1="90" y1="230" x2="90" y2="310"/><line x1="102" y1="230" x2="102" y2="310"/><line x1="124" y1="230" x2="124" y2="310"/><line x1="160" y1="230" x2="160" y2="310"/><line x1="200" y1="230" x2="200" y2="310"/><line x1="236" y1="230" x2="236" y2="310"/><line x1="258" y1="230" x2="258" y2="310"/><line x1="270" y1="230" x2="270" y2="310"/><line x1="284" y1="230" x2="284" y2="310"/><line x1="300" y1="230" x2="300" y2="310"/><line x1="320" y1="230" x2="320" y2="310"/><line x1="356" y1="230" x2="356" y2="310"/><line x1="396" y1="230" x2="396" y2="310"/><line x1="432" y1="230" x2="432" y2="310"/><line x1="454" y1="230" x2="454" y2="310"/><line x1="466" y1="230" x2="466" y2="310"/><line x1="480" y1="230" x2="480" y2="310"/><line x1="496" y1="230" x2="496" y2="310"/><line x1="516" y1="230" x2="516" y2="310"/><line x1="552" y1="230" x2="552" y2="310"/>
+</g>
+<text x="60" y="335" fill="#222">compression</text>
+<text x="170" y="335" fill="#222">rarefaction</text>
+<text x="400" y="335" fill="#222">compression</text>
+</svg>

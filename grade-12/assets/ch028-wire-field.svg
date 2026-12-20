@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f6fb2"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Field of a long straight wire (current out of the page)</text>
+<circle cx="300" cy="190" r="55" fill="none" stroke="#1f6fb2" stroke-width="2.5"/>
+<circle cx="300" cy="190" r="100" fill="none" stroke="#1f6fb2" stroke-width="2.5"/>
+<circle cx="300" cy="190" r="145" fill="none" stroke="#1f6fb2" stroke-width="2.5"/>
+<circle cx="300" cy="190" r="9" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="300" cy="190" r="2.5" fill="#222"/>
+<text x="318" y="186" fill="#222">I</text>
+<line x1="355" y1="190" x2="355" y2="186" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="245" y1="190" x2="245" y2="194" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="300" y1="135" x2="296" y2="135" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="300" y1="245" x2="304" y2="245" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="470" y="120" fill="#c0392b">B = μ₀I / 2πr</text>
+<text x="470" y="142" fill="#222">counter-clockwise</text>
+<text x="470" y="162" fill="#222">B falls as 1/r</text>
+<text x="40" y="300" fill="#222">Right-hand rule: thumb along I,</text>
+<text x="40" y="320" fill="#222">fingers curl in the direction of B</text>
+</svg>

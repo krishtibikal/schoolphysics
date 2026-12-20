@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6fb2"/></marker>
+<marker id="b" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="20" y="30" font-size="16">Before</text>
+<line x1="20" y1="110" x2="580" y2="110" stroke="#222" stroke-width="2"/>
+<rect x="100" y="60" width="50" height="50" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="118" y="92">m₁</text>
+<rect x="330" y="70" width="40" height="40" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="340" y="96">m₂</text>
+<line x1="125" y1="45" x2="215" y2="45" stroke="#1f6fb2" stroke-width="3" marker-end="url(#a)"/>
+<text x="150" y="38" fill="#1f6fb2">v₁</text>
+<line x1="350" y1="55" x2="290" y2="55" stroke="#c0392b" stroke-width="3" marker-end="url(#b)"/>
+<text x="305" y="48" fill="#c0392b">v₂</text>
+<text x="20" y="200" font-size="16">After</text>
+<line x1="20" y1="280" x2="580" y2="280" stroke="#222" stroke-width="2"/>
+<rect x="190" y="230" width="50" height="50" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="208" y="262">m₁</text>
+<rect x="420" y="240" width="40" height="40" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="430" y="266">m₂</text>
+<line x1="215" y1="215" x2="155" y2="215" stroke="#1f6fb2" stroke-width="3" marker-end="url(#a)"/>
+<text x="170" y="208" fill="#1f6fb2">v₁′</text>
+<line x1="440" y1="225" x2="530" y2="225" stroke="#c0392b" stroke-width="3" marker-end="url(#b)"/>
+<text x="470" y="218" fill="#c0392b">v₂′</text>
+<text x="40" y="335">Momentum: m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′     Restitution: v₂′ − v₁′ = −e (v₂ − v₁)</text>
+</svg>

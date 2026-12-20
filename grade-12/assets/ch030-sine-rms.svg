@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs>
+<rect width="600" height="360" fill="#fff"/>
+<line x1="40" y1="180" x2="580" y2="180" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="60" y1="330" x2="60" y2="30" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="570" y="200">t</text><text x="30" y="30">i</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="2.5" points="60.0,180.0 70.0,152.6 80.0,127.0 90.0,104.7 100.0,87.1 110.0,75.4 120.0,70.2 130.0,71.9 140.0,80.5 150.0,95.2 160.0,115.3 170.0,139.5 180.0,166.2 190.0,193.8 200.0,220.5 210.0,244.7 220.0,264.8 230.0,279.5 240.0,288.1 250.0,289.8 260.0,284.6 270.0,272.9 280.0,255.3 290.0,233.0 300.0,207.4 310.0,180.0 320.0,152.6 330.0,127.0 340.0,104.7 350.0,87.1 360.0,75.4 370.0,70.2 380.0,71.9 390.0,80.5 400.0,95.2 410.0,115.3 420.0,139.5 430.0,166.2 440.0,193.8 450.0,220.5 460.0,244.7 470.0,264.8 480.0,279.5 490.0,288.1 500.0,289.8 510.0,284.6 520.0,272.9 530.0,255.3 540.0,233.0 550.0,207.4 560.0,180.0"/>
+<line x1="60" y1="70" x2="560" y2="70" stroke="#999" stroke-dasharray="5,4"/>
+<text x="64" y="62" fill="#c0392b">I₀ (peak)</text>
+<line x1="60" y1="102" x2="560" y2="102" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="7,4"/>
+<text x="420" y="96" fill="#c0392b">I_rms = I₀/√2 ≈ 0.707 I₀</text>
+<line x1="60" y1="290" x2="560" y2="290" stroke="#999" stroke-dasharray="5,4"/>
+<text x="64" y="310">−I₀</text>
+<line x1="60" y1="180" x2="60" y2="186" stroke="#222"/>
+<line x1="185" y1="174" x2="185" y2="186" stroke="#222"/><text x="165" y="205">T/2</text>
+<line x1="310" y1="174" x2="310" y2="186" stroke="#222"/><text x="305" y="205">T</text>
+<line x1="560" y1="174" x2="560" y2="186" stroke="#222"/><text x="545" y="205">2T</text>
+<text x="330" y="345" text-anchor="middle">i = I₀ sin(ωt),  ω = 2πf = 2π/T</text>
+</svg>

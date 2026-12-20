@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6fb2"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="26" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Partly filled capacitors</text>
+<text x="150" y="55" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">Slab of thickness t (series)</text>
+<rect x="60" y="80" width="180" height="10" fill="#c0392b"/><rect x="60" y="250" width="180" height="10" fill="#1f6fb2"/>
+<rect x="60" y="130" width="180" height="60" fill="#d6e7f5" stroke="#1f6fb2"/><text x="150" y="166" fill="#222" font-size="14" text-anchor="middle" font-weight="normal">κ, thickness t</text>
+<text x="150" y="118" fill="#222" font-size="13" text-anchor="middle" font-weight="normal">air</text>
+<text x="150" y="226" fill="#222" font-size="13" text-anchor="middle" font-weight="normal">air</text>
+<line x1="255" y1="90" x2="255" y2="250" stroke="#222" marker-start="url(#k)" marker-end="url(#k)"/><text x="272" y="175" fill="#222" font-size="15" text-anchor="start" font-weight="normal">d</text>
+<text x="150" y="288" fill="#1f6fb2" font-size="14" text-anchor="middle" font-weight="normal">C = ε₀A / (d − t + t/κ)</text>
+<text x="450" y="55" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">Slab filling area A₂ (parallel)</text>
+<rect x="360" y="80" width="180" height="10" fill="#c0392b"/><rect x="360" y="250" width="180" height="10" fill="#1f6fb2"/>
+<rect x="450" y="90" width="90" height="160" fill="#d6e7f5" stroke="#1f6fb2"/><text x="405" y="175" fill="#222" font-size="14" text-anchor="middle" font-weight="normal">air</text>
+<text x="495" y="175" fill="#222" font-size="15" text-anchor="middle" font-weight="normal">κ</text>
+<text x="405" y="70" fill="#222" font-size="13" text-anchor="middle" font-weight="normal">A₁</text>
+<text x="495" y="70" fill="#222" font-size="13" text-anchor="middle" font-weight="normal">A₂</text>
+<text x="450" y="288" fill="#1f6fb2" font-size="14" text-anchor="middle" font-weight="normal">C = ε₀(A₁ + κA₂)/d</text>
+<text x="300" y="330" fill="#222" font-size="14" text-anchor="middle" font-weight="normal">Series layers: add 1/C.   Side-by-side regions: add C.</text>
+</svg>

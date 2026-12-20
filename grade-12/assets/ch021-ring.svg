@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14"><defs><marker id="r" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker><marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f6fb2"/></marker><marker id="k" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs><rect width="600" height="360" fill="#fff"/><g fill="#222"><text x="300" y="24" text-anchor="middle" font-size="16" font-weight="bold">Ring of charge: only the axial components add</text></g>
+<ellipse cx="200" cy="200" rx="40" ry="105" fill="none" stroke="#222" stroke-width="3"/>
+<line x1="200" y1="200" x2="540" y2="200" stroke="#888" stroke-dasharray="5 4"/>
+<circle cx="450" cy="200" r="5" fill="#222"/>
+<line x1="200" y1="200" x2="200" y2="95" stroke="#222"/>
+<line x1="200" y1="95" x2="450" y2="200" stroke="#222"/>
+<circle cx="200" cy="95" r="5" fill="#c0392b"/>
+<line x1="450" y1="200" x2="530" y2="200" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+<line x1="450" y1="200" x2="505" y2="154" stroke="#1f6fb2" stroke-width="2" marker-end="url(#b)"/>
+<line x1="450" y1="200" x2="505" y2="246" stroke="#1f6fb2" stroke-width="2" marker-end="url(#b)"/>
+<g fill="#222"><text x="168" y="180">R</text><text x="320" y="135">s = &#8730;(R&#178;+z&#178;)</text><text x="320" y="224">z</text><text x="456" y="224">P</text><text x="535" y="195" fill="#c0392b">E total</text><text x="510" y="150" fill="#1f6fb2">dE</text><text x="510" y="262" fill="#1f6fb2">dE (opposite dq)</text><text x="212" y="92" fill="#c0392b">dq</text>
+<text x="415" y="190">&#945;</text></g>
+<text x="300" y="320" text-anchor="middle" fill="#222">E = kQz/(R&#178;+z&#178;)&#179;&#8274;&#178;   (perpendicular parts cancel in pairs)</text></svg>

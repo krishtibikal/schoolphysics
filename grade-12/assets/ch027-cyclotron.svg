@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker>
+<marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Cyclotron: spiral path between two dees</text>
+<path d="M300,60 A130,130 0 0,0 300,320 Z" fill="#eef4fa" stroke="#222" stroke-width="2.5"/>
+<path d="M312,60 A130,130 0 0,1 312,320 Z" fill="#eef4fa" stroke="#222" stroke-width="2.5"/>
+<text x="220" y="196" text-anchor="middle" fill="#222" font-size="16">D₁</text>
+<text x="394" y="196" text-anchor="middle" fill="#222" font-size="16">D₂</text>
+<path d="M306,190 A12,12 0 0,0 306,166 A24,24 0 0,0 306,214 A36,36 0 0,0 306,142 A48,48 0 0,0 306,238 A60,60 0 0,0 306,118 A72,72 0 0,0 306,262" stroke="#1f6fb2" stroke-width="2.5" fill="none"/>
+<circle cx="306" cy="190" r="5" fill="#c0392b"/>
+<text x="306" y="176" text-anchor="middle" fill="#c0392b" font-size="13">source</text>
+<text x="306" y="345" text-anchor="middle" fill="#222" font-size="13">gap voltage alternates at f = qB/(2πm); r grows each half-turn</text>
+<text x="520" y="150" fill="#222" font-size="13">B into page</text>
+<g stroke="#222" stroke-width="2" fill="none"><circle cx="540" cy="190" r="11"/><path d="M534,184 L546,196 M534,196 L546,184"/></g>
+<text x="40" y="196" fill="#222" font-size="13">~ oscillator</text>
+<line x1="95" y1="190" x2="170" y2="190" stroke="#222" stroke-width="2"/>
+</svg>

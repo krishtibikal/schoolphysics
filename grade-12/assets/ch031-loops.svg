@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker>
+<marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1f6fb2"/></marker>
+<marker id="c" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="28" text-anchor="middle" font-size="15">Faraday and Ampère–Maxwell loops on a wave travelling along +x</text>
+<line x1="40" y1="190" x2="560" y2="190" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="548" y="210">x</text>
+<rect x="150" y="90" width="120" height="100" fill="none" stroke="#1f6fb2" stroke-width="2.5"/>
+<line x1="150" y1="90" x2="150" y2="190" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#b)" stroke-dasharray="0"/>
+<line x1="270" y1="190" x2="270" y2="90" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#b)"/>
+<text x="120" y="145" fill="#1f6fb2">E(x)</text>
+<text x="278" y="145" fill="#1f6fb2">E(x+dx)</text>
+<text x="190" y="80" fill="#1f6fb2">loop in the xy-plane, height h, width dx</text>
+<text x="185" y="215" fill="#222">B_z through the loop</text>
+<text x="40" y="260" fill="#1f6fb2">Faraday: (E(x+dx) − E(x))h = −(∂B_z/∂t) h dx  ⇒  ∂E_y/∂x = −∂B_z/∂t</text>
+<rect x="330" y="150" width="120" height="30" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+<text x="335" y="135" fill="#c0392b">loop in the xz-plane</text>
+<text x="40" y="290" fill="#c0392b">Ampère–Maxwell: −(∂B_z/∂x) dx·w = μ₀ε₀ (∂E_y/∂t) w dx  ⇒  ∂B_z/∂x = −μ₀ε₀ ∂E_y/∂t</text>
+<text x="40" y="325" fill="#222">Eliminating B:  ∂²E_y/∂x² = μ₀ε₀ ∂²E_y/∂t²   ⇒   c = 1/√(μ₀ε₀)</text>
+</svg>

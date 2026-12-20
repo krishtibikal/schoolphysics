@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker>
+<marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker>
+<g id="x"><circle cx="0" cy="0" r="6" fill="none" stroke="#9aa5b1" stroke-width="1.5"/><path d="M-4,-4 L4,4 M-4,4 L4,-4" stroke="#9aa5b1" stroke-width="1.5"/></g>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Velocity selector and mass spectrometer</text>
+<circle cx="200" cy="52" r="6" fill="#222"/>
+<text x="215" y="50" fill="#222" font-size="13">ion source</text>
+<line x1="170" y1="75" x2="230" y2="75" stroke="#222" stroke-width="3"/><line x1="170" y1="90" x2="230" y2="90" stroke="#222" stroke-width="3"/>
+<text x="240" y="86" fill="#222" font-size="13">accelerating voltage V</text>
+<line x1="200" y1="58" x2="200" y2="220" stroke="#1f6fb2" stroke-width="2.5"/>
+<line x1="165" y1="120" x2="165" y2="195" stroke="#222" stroke-width="3"/><line x1="235" y1="120" x2="235" y2="195" stroke="#222" stroke-width="3"/>
+<text x="148" y="160" text-anchor="end" fill="#222" font-size="13">−</text><text x="250" y="160" fill="#222" font-size="13">+</text>
+<line x1="195" y1="140" x2="178" y2="140" stroke="#c0392b" stroke-width="2.5" marker-end="url(#b)"/><text x="177" y="134" fill="#c0392b" font-size="13">F_E</text>
+<use href="#x" x="210" y="165"/><use href="#x" x="210" y="135"/>
+<text x="340" y="150" fill="#222" font-size="13">selector: crossed E and B,</text><text x="340" y="168" fill="#222" font-size="13">only v = E/B passes straight</text>
+<line x1="60" y1="220" x2="540" y2="220" stroke="#222" stroke-width="2.5"/>
+<rect x="195" y="216" width="10" height="8" fill="#fff"/>
+<g>
+<use href="#x" x="80" y="250"/><use href="#x" x="140" y="250"/><use href="#x" x="200" y="300"/><use href="#x" x="260" y="320"/><use href="#x" x="480" y="250"/><use href="#x" x="420" y="320"/><use href="#x" x="400" y="260"/><use href="#x" x="80" y="310"/><use href="#x" x="520" y="300"/>
+</g>
+<path d="M200,220 A60,60 0 0,0 320,220" stroke="#1f6fb2" stroke-width="3" fill="none"/>
+<path d="M200,220 A80,80 0 0,0 360,220" stroke="#c0392b" stroke-width="3" fill="none"/>
+<text x="260" y="268" text-anchor="middle" fill="#1f6fb2" font-size="13">light ion</text>
+<text x="280" y="312" text-anchor="middle" fill="#c0392b" font-size="13">heavy ion</text>
+<rect x="318" y="214" width="8" height="12" fill="#1f6fb2"/><rect x="356" y="214" width="8" height="12" fill="#c0392b"/>
+<text x="90" y="240" fill="#222" font-size="13">B′ into page</text>
+<text x="450" y="205" fill="#222" font-size="13">detector line</text>
+<line x1="200" y1="342" x2="360" y2="342" stroke="#222" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="280" y="356" text-anchor="middle" fill="#222" font-size="13">landing positions x = 2r = 2mv/(qB′)</text>
+</svg>

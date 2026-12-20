@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker>
+<marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f6fb2"/></marker></defs>
+<rect width="600" height="360" fill="#fff"/>
+<line x1="200" y1="320" x2="200" y2="230" stroke="#222" stroke-width="5"/>
+<line x1="200" y1="230" x2="440" y2="190" stroke="#222" stroke-width="3"/>
+<circle cx="200" cy="230" r="5" fill="#222"/>
+<ellipse cx="440" cy="190" rx="22" ry="50" fill="#cfe3f3" stroke="#1f6fb2" stroke-width="2"/>
+<text x="150" y="345" fill="#222">pivot</text>
+<line x1="200" y1="230" x2="320" y2="210" stroke="#1f6fb2" stroke-width="3" marker-end="url(#b)"/>
+<text x="250" y="198" fill="#1f6fb2">L (spin)</text>
+<line x1="440" y1="250" x2="440" y2="310" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<text x="450" y="300" fill="#c0392b">Mg</text>
+<path d="M130,140 A110,40 0 0 1 270,120" fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<text x="60" y="130" fill="#c0392b">precession Ω</text>
+<text x="330" y="60" fill="#222">Ω = Mgr / (Iω)</text>
+<text x="330" y="84" fill="#222">dL = τ dt  ⟂ L</text>
+</svg>

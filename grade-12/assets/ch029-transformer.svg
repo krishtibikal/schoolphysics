@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f6fb2"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Ideal transformer</text>
+<rect x="190" y="90" width="220" height="190" fill="#e8e8e8" stroke="#222" stroke-width="3"/>
+<rect x="240" y="140" width="120" height="90" fill="#fff" stroke="#222" stroke-width="3"/>
+<g stroke="#c0392b" stroke-width="4" fill="none">
+<ellipse cx="190" cy="130" rx="18" ry="8"/><ellipse cx="190" cy="155" rx="18" ry="8"/><ellipse cx="190" cy="180" rx="18" ry="8"/><ellipse cx="190" cy="205" rx="18" ry="8"/><ellipse cx="190" cy="230" rx="18" ry="8"/>
+</g>
+<g stroke="#1f6fb2" stroke-width="4" fill="none">
+<ellipse cx="410" cy="150" rx="18" ry="8"/><ellipse cx="410" cy="190" rx="18" ry="8"/><ellipse cx="410" cy="230" rx="18" ry="8"/>
+</g>
+<text x="70" y="190" fill="#c0392b" text-anchor="middle">primary</text>
+<text x="70" y="210" fill="#c0392b" text-anchor="middle">N₁, V₁, I₁</text>
+<text x="530" y="190" fill="#1f6fb2" text-anchor="middle">secondary</text>
+<text x="530" y="210" fill="#1f6fb2" text-anchor="middle">N₂, V₂, I₂</text>
+<text x="300" y="118" text-anchor="middle" fill="#222">laminated iron core</text>
+<ellipse cx="300" cy="185" rx="42" ry="30" fill="none" stroke="#1f6fb2" stroke-width="2.5" stroke-dasharray="1,0"/>
+<line x1="258" y1="185" x2="258" y2="180" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="300" y="190" text-anchor="middle" fill="#1f6fb2">Φ</text>
+<text x="300" y="320" text-anchor="middle" fill="#222">V₂/V₁ = N₂/N₁ and I₁/I₂ = N₂/N₁ (no losses)</text>
+</svg>

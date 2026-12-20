@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6fb2"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="28" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Two charged spheres joined by a wire: equal V, unequal σ</text>
+<circle cx="170" cy="180" r="100" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="2.5"/><circle cx="450" cy="180" r="50" fill="#fdecea" stroke="#c0392b" stroke-width="2.5"/>
+<line x1="270" y1="180" x2="400" y2="180" stroke="#222" stroke-width="2.5"/>
+<text x="170" y="175" fill="#222" font-size="15" text-anchor="middle" font-weight="normal">R₁ (large)</text>
+<text x="170" y="197" fill="#222" font-size="14" text-anchor="middle" font-weight="normal">Q₁ = R₁V/k</text>
+<text x="450" y="175" fill="#222" font-size="15" text-anchor="middle" font-weight="normal">R₂</text>
+<text x="450" y="197" fill="#222" font-size="13" text-anchor="middle" font-weight="normal">Q₂ = R₂V/k</text>
+<text x="170" y="310" fill="#1f6fb2" font-size="14" text-anchor="middle" font-weight="normal">small σ₁, weak field</text>
+<text x="450" y="310" fill="#c0392b" font-size="14" text-anchor="middle" font-weight="normal">large σ₂, strong field</text>
+<text x="300" y="342" fill="#222" font-size="14" text-anchor="middle" font-weight="normal">σ₁/σ₂ = R₂/R₁  —  charge crowds onto small radii of curvature</text>
+<line x1="500.0" y1="180.0" x2="530.0" y2="180.0" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="485.4" y1="215.4" x2="506.6" y2="236.6" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="450.0" y1="230.0" x2="450.0" y2="260.0" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="414.6" y1="215.4" x2="393.4" y2="236.6" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="400.0" y1="180.0" x2="370.0" y2="180.0" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="414.6" y1="144.6" x2="393.4" y2="123.4" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="450.0" y1="130.0" x2="450.0" y2="100.0" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="485.4" y1="144.6" x2="506.6" y2="123.4" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="240.7" y1="250.7" x2="254.9" y2="264.9" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="170.0" y1="280.0" x2="170.0" y2="300.0" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="99.3" y1="250.7" x2="85.1" y2="264.9" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="70.0" y1="180.0" x2="50.0" y2="180.0" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="99.3" y1="109.3" x2="85.1" y2="95.1" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="170.0" y1="80.0" x2="170.0" y2="60.0" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+<line x1="240.7" y1="109.3" x2="254.9" y2="95.1" stroke="#c0392b" stroke-width="1.5" marker-end="url(#r)"/>
+</svg>

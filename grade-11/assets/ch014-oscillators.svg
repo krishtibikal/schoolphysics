@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<rect width="600" height="360" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker></defs>
+<line x1="30" y1="230" x2="290" y2="230" stroke="#222" stroke-width="2"/>
+<line x1="30" y1="130" x2="30" y2="230" stroke="#222" stroke-width="3"/>
+<path d="M30,180 L60,180 L70,160 L90,200 L110,160 L130,200 L150,160 L160,180 L170,180" fill="none" stroke="#1f6fb2" stroke-width="2.5"/>
+<rect x="170" y="150" width="60" height="80" fill="#eee" stroke="#222" stroke-width="2"/>
+<text x="188" y="196">m</text>
+<line x1="200" y1="260" x2="260" y2="260" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<text x="205" y="285" fill="#c0392b">x</text>
+<text x="30" y="110" fill="#222">T = 2&#960;&#8730;(m/k)</text>
+<line x1="450" y1="40" x2="550" y2="40" stroke="#222" stroke-width="4"/>
+<line x1="500" y1="40" x2="430" y2="260" stroke="#222" stroke-width="1.5"/>
+<line x1="500" y1="40" x2="500" y2="260" stroke="#999" stroke-dasharray="4 4"/>
+<circle cx="430" cy="260" r="16" fill="#1f6fb2"/>
+<path d="M500,100 A60,60 0 0 0 481,97" fill="none" stroke="#222"/>
+<text x="478" y="125" fill="#222">&#952;</text>
+<text x="440" y="150" fill="#222">L</text>
+<text x="400" y="310" fill="#222">T = 2&#960;&#8730;(L/g)</text>
+</svg>

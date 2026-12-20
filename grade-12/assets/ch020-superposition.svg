@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker>
+<marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f6fb2"/></marker></defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Superposition: net force on a test charge q at P (Example 4)</text>
+<g fill="#222">
+<circle cx="150" cy="300" r="18" fill="#fdecea" stroke="#c0392b" stroke-width="2"/><text x="150" y="306" text-anchor="middle" font-size="17">+</text>
+<circle cx="450" cy="300" r="18" fill="#eaf2fb" stroke="#1f6fb2" stroke-width="2"/><text x="450" y="306" text-anchor="middle" font-size="17">&#8722;</text>
+<circle cx="300" cy="120" r="12" fill="#fdecea" stroke="#c0392b" stroke-width="2"/><text x="300" y="125" text-anchor="middle" font-size="14">+</text>
+<text x="300" y="98" text-anchor="middle">P (test charge q)</text>
+<text x="150" y="338" text-anchor="middle">A: +2 &#956;C</text><text x="450" y="338" text-anchor="middle">B: &#8722;2 &#956;C</text>
+<line x1="150" y1="300" x2="300" y2="120" stroke="#888" stroke-dasharray="5 4"/>
+<line x1="450" y1="300" x2="300" y2="120" stroke="#888" stroke-dasharray="5 4"/>
+<line x1="300" y1="300" x2="300" y2="120" stroke="#ccc" stroke-dasharray="2 4"/>
+<line x1="150" y1="300" x2="450" y2="300" stroke="#ccc"/>
+<text x="195" y="195" fill="#555">0.25 m</text><text x="385" y="195" fill="#555">0.25 m</text>
+<text x="300" y="318" text-anchor="middle" fill="#555">0.30 m</text>
+<line x1="300" y1="120" x2="228" y2="40" stroke="#c0392b" stroke-width="0" />
+<line x1="300" y1="120" x2="392" y2="62" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<text x="400" y="56" fill="#c0392b">F from A (repulsion)</text>
+<line x1="300" y1="120" x2="392" y2="178" stroke="#1f6fb2" stroke-width="3" marker-end="url(#b)"/>
+<text x="400" y="190" fill="#1f6fb2">F from B (attraction)</text>
+<line x1="300" y1="120" x2="440" y2="120" stroke="#222" stroke-width="3.5" marker-end="url(#a)"/>
+<text x="452" y="125" fill="#222">F net (+x)</text>
+</g></svg>

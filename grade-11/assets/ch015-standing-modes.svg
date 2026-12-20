@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<rect width="600" height="360" fill="#fff"/>
+<g stroke="#222" stroke-width="3"><line x1="60" y1="20" x2="60" y2="340"/><line x1="540" y1="20" x2="540" y2="340"/></g>
+<g fill="none" stroke="#1f6fb2" stroke-width="2.5">
+<path d="M60,60 Q300,10 540,60"/><path d="M60,60 Q300,110 540,60" stroke-dasharray="5 4"/>
+<path d="M60,160 C140,100 220,100 300,160 C380,220 460,220 540,160"/><path d="M60,160 C140,220 220,220 300,160 C380,100 460,100 540,160" stroke-dasharray="5 4"/>
+<path d="M60,270 C100,230 140,230 180,270 C220,310 260,310 300,270 C340,230 380,230 420,270 C460,310 500,310 540,270"/><path d="M60,270 C100,310 140,310 180,270 C220,230 260,230 300,270 C340,310 380,310 420,270 C460,230 500,230 540,270" stroke-dasharray="5 4"/>
+</g>
+<g fill="#222">
+<text x="70" y="25">n = 1 : L = &#955;/2, f&#8321; = v/2L</text>
+<text x="70" y="125">n = 2 : L = &#955;, f&#8322; = 2f&#8321;</text>
+<text x="70" y="235">n = 3 : L = 3&#955;/2, f&#8323; = 3f&#8321;</text>
+<text x="230" y="352">N = nodes (fixed), A = antinodes</text>
+</g>
+</svg>

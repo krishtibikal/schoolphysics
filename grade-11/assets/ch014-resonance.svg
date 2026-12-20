@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<rect width="600" height="360" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs>
+<line x1="60" y1="310" x2="570" y2="310" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="60" y1="310" x2="60" y2="30" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M60,290 C150,285 220,260 270,200 C290,60 310,40 320,45 C335,50 360,150 380,240 C420,290 480,300 560,305" fill="none" stroke="#1f6fb2" stroke-width="2.5"/>
+<path d="M60,290 C150,285 220,280 270,260 C290,230 310,205 320,205 C335,205 360,250 380,275 C420,295 480,303 560,306" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+<line x1="320" y1="30" x2="320" y2="310" stroke="#999" stroke-dasharray="4 4"/>
+<text x="296" y="330" fill="#222">&#969;&#8320;</text>
+<text x="500" y="330" fill="#222">driving &#969;</text>
+<text x="70" y="40" fill="#222">amplitude A</text>
+<text x="360" y="70" fill="#1f6fb2">light damping (high Q)</text>
+<text x="360" y="190" fill="#c0392b">heavy damping</text>
+</svg>

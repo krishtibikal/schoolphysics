@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<line x1="20" y1="180" x2="580" y2="180" stroke="#222" stroke-width="1.5"/>
+<path d="M100,110 Q118,180 100,250 Q82,180 100,110 z" fill="#dbeaf7" stroke="#1f6fb2" stroke-width="2"/>
+<path d="M400,150 Q410,180 400,210 Q390,180 400,150 z" fill="#dbeaf7" stroke="#1f6fb2" stroke-width="2"/>
+<line x1="30" y1="120" x2="100" y2="127" stroke="#c0392b" stroke-width="2"/>
+<line x1="30" y1="173" x2="100" y2="180" stroke="#c0392b" stroke-width="2"/>
+<line x1="100" y1="127" x2="340" y2="204" stroke="#c0392b" stroke-width="2"/>
+<line x1="100" y1="180" x2="340" y2="204" stroke="#c0392b" stroke-width="2"/>
+<line x1="340" y1="204" x2="400" y2="225" stroke="#c0392b" stroke-width="2"/>
+<line x1="400" y1="225" x2="560" y2="165" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<line x1="340" y1="204" x2="400" y2="204" stroke="#c0392b" stroke-width="0"/>
+<line x1="400" y1="210" x2="560" y2="150" stroke="#1f6fb2" stroke-width="2" marker-end="url(#a)"/>
+<line x1="340" y1="204" x2="400" y2="210" stroke="#1f6fb2" stroke-width="2"/>
+<line x1="340" y1="170" x2="340" y2="215" stroke="#222" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="60" y="275">objective (fo)</text>
+<text x="360" y="150">eyepiece (fe)</text>
+<text x="300" y="245">intermediate image</text>
+<text x="20" y="320">Separation = fo + fe. Angular magnification m = -fo / fe.</text>
+<text x="20" y="340">Parallel rays from a distant object leave the eyepiece parallel, but steeper.</text>
+</svg>

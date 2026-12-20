@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<rect x="0" y="180" width="600" height="180" fill="#eaf3fb"/>
+<line x1="0" y1="180" x2="600" y2="180" stroke="#222" stroke-width="2"/>
+<line x1="200" y1="60" x2="200" y2="320" stroke="#222" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="270.7" y1="109.3" x2="200" y2="180" stroke="#1f6fb2" stroke-width="3"/>
+<line x1="231.4" y1="238.8" x2="341.4" y2="180" stroke="#1f6fb2" stroke-width="3"/>
+<line x1="270.7" y1="109.3" x2="341.4" y2="180" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<line x1="200" y1="180" x2="231.4" y2="238.8" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M133.3,180 A66.7,66.7 0 0 0 266.7,180" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="262" y="100">B</text><text x="180" y="172">A</text><text x="346" y="172">C</text><text x="236" y="256">E</text>
+<text x="20" y="40">Medium 1 (speed v1)</text>
+<text x="20" y="215">Medium 2 (speed v2 less than v1)</text>
+<text x="210" y="150">i</text>
+<text x="205" y="215">r</text>
+<text x="380" y="130">BC = v1 t</text>
+<text x="380" y="250">AE = v2 t</text>
+<text x="30" y="300">sin i / sin r = BC/AC divided by AE/AC = v1 / v2 = n2 / n1</text>
+</svg>

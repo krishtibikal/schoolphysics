@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<rect width="600" height="360" fill="#fff"/>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#222"/></marker><marker id="r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#c0392b"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#1f6fb2"/></marker></defs>
+<text x="300" y="24" text-anchor="middle" font-size="16" fill="#222">x–t graph: velocity is the slope</text>
+<line x1="70" y1="300" x2="540" y2="300" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/><line x1="70" y1="300" x2="70" y2="40" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="530" y="322" fill="#222">t (s)</text><text x="78" y="46" fill="#222">x (m)</text>
+<polyline fill="none" stroke="#1f6fb2" stroke-width="3" points="70.0,300.0 81.0,299.9 92.0,299.4 103.0,298.6 114.0,297.6 125.0,296.2 136.0,294.6 147.0,292.6 158.0,290.4 169.0,287.9 180.0,285.0 191.0,281.9 202.0,278.4 213.0,274.6 224.0,270.6 235.0,266.2 246.0,261.6 257.0,256.6 268.0,251.4 279.0,245.8 290.0,240.0 301.0,233.8 312.0,227.4 323.0,220.6 334.0,213.6 345.0,206.2 356.0,198.6 367.0,190.6 378.0,182.4 389.0,173.8 400.0,165.0 411.0,155.8 422.0,146.4 433.0,136.6 444.0,126.6 455.0,116.2 466.0,105.6 477.0,94.6 488.0,83.4 499.0,71.8 510.0,60.0"/>
+<line x1="180" y1="300" x2="400" y2="180" stroke="#c0392b" stroke-width="2"/>
+<line x1="290" y1="240" x2="400" y2="165" stroke="#222" stroke-dasharray="5,4"/>
+<circle cx="290" cy="240" r="5" fill="#c0392b"/><circle cx="400" cy="165" r="4" fill="#222"/>
+<text x="410" y="188" fill="#c0392b">tangent: v = dx/dt = 4 m/s at t = 2 s</text>
+<text x="410" y="160" fill="#222">secant: average velocity</text>
+<text x="410" y="140" fill="#222">(2 s to 3 s) = 5 m/s</text>
+<text x="170" y="322" fill="#222">1</text><text x="280" y="322" fill="#222">2</text><text x="390" y="322" fill="#222">3</text>
+<text x="80" y="90" fill="#1f6fb2">x = t²</text>
+</svg>

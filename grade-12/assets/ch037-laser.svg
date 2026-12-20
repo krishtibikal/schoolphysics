@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1f6fb2"/></marker><marker id="c" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs>
+<text x="20" y="24" font-weight="bold" fill="#222">Three-level laser scheme (ruby)</text>
+<g stroke="#222" stroke-width="3"><line x1="150" y1="320" x2="330" y2="320"/><line x1="150" y1="190" x2="330" y2="190" /><line x1="150" y1="60" x2="330" y2="60"/></g>
+<text x="340" y="324" fill="#222">E₁ ground</text><text x="340" y="194" fill="#222">E₂ metastable (long-lived)</text><text x="340" y="64" fill="#222">E₃ pump band</text>
+<line x1="190" y1="314" x2="190" y2="66" stroke="#1f6fb2" stroke-width="3" marker-end="url(#b)"/><text x="40" y="160" fill="#1f6fb2">pump (flash)</text>
+<line x1="230" y1="66" x2="230" y2="184" stroke="#222" stroke-dasharray="5,4" marker-end="url(#c)"/><text x="235" y="130" fill="#222" font-size="12">fast non-radiative</text>
+<line x1="290" y1="184" x2="290" y2="326" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/><text x="190" y="270" fill="#c0392b">stimulated</text><text x="190" y="288" fill="#c0392b">emission</text>
+<text x="40" y="350" fill="#222">Population inversion N₂ greater than N₁ ⇒ light amplification; photons emitted in phase.</text>
+</svg>

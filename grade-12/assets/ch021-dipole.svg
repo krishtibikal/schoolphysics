@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14"><defs><marker id="r" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker><marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f6fb2"/></marker><marker id="k" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs><rect width="600" height="360" fill="#fff"/><g fill="#222" stroke="none"><text x="300" y="24" text-anchor="middle" font-size="16" font-weight="bold">Dipole: field on the axis and on the equatorial line</text></g>
+<g stroke="#222" stroke-width="1.5" fill="none"><line x1="60" y1="180" x2="560" y2="180" stroke-dasharray="4 4" stroke="#aaa"/><line x1="250" y1="60" x2="250" y2="330" stroke-dasharray="4 4" stroke="#aaa"/></g>
+<circle cx="215" cy="180" r="14" fill="#eaf2fb" stroke="#1f6fb2" stroke-width="2"/><circle cx="285" cy="180" r="14" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+<g font-size="16" text-anchor="middle"><text x="215" y="186" fill="#1f6fb2">&#8722;q</text><text x="285" y="186" fill="#c0392b">+q</text></g>
+<line x1="215" y1="205" x2="285" y2="205" stroke="#222" stroke-width="2" marker-end="url(#k)"/><text x="250" y="224" text-anchor="middle" fill="#222">p (from &#8722; to +), 2a</text>
+<g fill="#222"><text x="520" y="170">axis point P</text><text x="262" y="72">equatorial point Q</text></g>
+<line x1="285" y1="180" x2="500" y2="180" stroke="#222" stroke-width="1"/>
+<circle cx="500" cy="180" r="4" fill="#222"/>
+<line x1="250" y1="195" x2="250" y2="195"/>
+<line x1="250" y1="180" x2="250" y2="90" stroke="#222"/><circle cx="250" cy="90" r="4" fill="#222"/>
+<line x1="380" y1="180" x2="470" y2="180" stroke="#c0392b" stroke-width="0"/>
+<line x1="500" y1="180" x2="560" y2="180" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/><text x="525" y="204" fill="#c0392b">E on axis</text>
+<line x1="250" y1="90" x2="250" y2="90" />
+<line x1="250" y1="90" x2="170" y2="90" stroke="#1f6fb2" stroke-width="3" marker-end="url(#b)"/><text x="262" y="110" fill="#1f6fb2">E on bisector (antiparallel to p)</text>
+<g fill="#222"><text x="370" y="170">r</text><text x="236" y="140">r</text></g>
+<text x="300" y="320" text-anchor="middle" fill="#222">Axis: E = 2kp/r&#179;    Equatorial: E = kp/r&#179;   (r &#8811; a)</text></svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Delta (Δ) to star (Y) transformation</text>
+<g stroke="#222" stroke-width="2.5" fill="none">
+<line x1="150" y1="80" x2="70" y2="250"/><line x1="70" y1="250" x2="230" y2="250"/><line x1="230" y1="250" x2="150" y2="80"/>
+<line x1="450" y1="80" x2="450" y2="180"/><line x1="450" y1="180" x2="380" y2="250"/><line x1="450" y1="180" x2="520" y2="250"/>
+</g>
+<g fill="#fff" stroke="#222" stroke-width="2.5">
+<rect x="88" y="158" width="44" height="16" transform="rotate(115 110 166)"/>
+<rect x="168" y="158" width="44" height="16" transform="rotate(65 190 166)"/>
+<rect x="128" y="242" width="44" height="16"/>
+<rect x="433" y="123" width="34" height="14" transform="rotate(90 450 130)"/>
+<rect x="395" y="208" width="40" height="14" transform="rotate(-45 415 215)" />
+<rect x="465" y="208" width="40" height="14" transform="rotate(45 485 215)" />
+</g>
+<g fill="#222">
+<circle cx="150" cy="80" r="4"/><circle cx="70" cy="250" r="4"/><circle cx="230" cy="250" r="4"/>
+<circle cx="450" cy="80" r="4"/><circle cx="380" cy="250" r="4"/><circle cx="520" cy="250" r="4"/><circle cx="450" cy="180" r="4"/>
+<text x="150" y="68" text-anchor="middle">A</text><text x="55" y="262">B</text><text x="238" y="262">C</text>
+<text x="450" y="68" text-anchor="middle">A</text><text x="365" y="262">B</text><text x="528" y="262">C</text>
+<text x="70" y="190" text-anchor="end">R_AB</text><text x="230" y="190">R_CA</text><text x="150" y="285" text-anchor="middle">R_BC</text>
+<text x="470" y="118">R_A</text><text x="385" y="190">R_B</text><text x="500" y="190">R_C</text>
+</g>
+<line x1="265" y1="170" x2="335" y2="170" stroke="#222" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="300" y="158" text-anchor="middle" fill="#1f6fb2" font-size="13">equivalent</text>
+<text x="300" y="335" text-anchor="middle" fill="#222">R_A = R_AB R_CA / Σ,  R_B = R_AB R_BC / Σ,  R_C = R_BC R_CA / Σ,  Σ = R_AB + R_BC + R_CA</text>
+</svg>

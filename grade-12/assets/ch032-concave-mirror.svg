@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker>
+<marker id="r" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#c0392b"/></marker>
+<marker id="b" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#1f6fb2"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<line x1="20" y1="180" x2="580" y2="180" stroke="#999" stroke-width="1.2"/>
+<path d="M503.8,65.3 A200,200 0 0 1 503.8,294.7" fill="none" stroke="#222" stroke-width="3.5"/>
+<g stroke="#222" stroke-width="1"><path d="M503.8,65.3 l10,-6 M510,75 l10,-6 M517,88 l9,-7 M524,103 l9,-7 M529,120 l9,-6 M533,138 l9,-5 M537,158 l9,-4 M539,180 l10,0 M537,202 l9,4 M533,222 l9,5 M529,240 l9,6 M524,257 l9,7 M517,272 l9,7 M510,285 l10,6"/></g>
+<line x1="240" y1="180" x2="240" y2="130" stroke="#222" stroke-width="3" marker-end="url(#a)"/>
+<text x="228" y="200">O</text>
+<line x1="390" y1="180" x2="390" y2="205" stroke="#1f6fb2" stroke-width="3" marker-end="url(#b)"/>
+<text x="396" y="222" fill="#1f6fb2">I (real, inverted, smaller)</text>
+<circle cx="340" cy="180" r="3" fill="#222"/><text x="333" y="198">C</text>
+<circle cx="440" cy="180" r="3" fill="#222"/><text x="433" y="198">F</text>
+<circle cx="540" cy="180" r="3" fill="#222"/><text x="545" y="198">P</text>
+<g stroke="#c0392b" stroke-width="1.8" fill="none">
+<polyline points="240,130 533.6,130" marker-end="url(#r)"/>
+<line x1="533.6" y1="130" x2="390" y2="206.7" marker-end="url(#r)"/>
+<line x1="240" y1="130" x2="538.5" y2="204.6"/>
+<line x1="538.5" y1="204.6" x2="390" y2="204.6" marker-end="url(#r)"/>
+<line x1="240" y1="130" x2="518.9" y2="269.4"/>
+</g>
+<text x="40" y="70" fill="#c0392b">Rays: parallel → through F;  through F → parallel;  through C → back on itself</text>
+<text x="40" y="330" fill="#222">Concave mirror, object beyond C: u = −3f, v = −1.5f, m = −0.5</text>
+<text x="40" y="100" fill="#222">R = 2f  (C at distance R, F at distance f from pole P)</text>
+</svg>

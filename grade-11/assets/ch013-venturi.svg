@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1f6fb2"/></marker></defs>
+<rect width="600" height="360" fill="#fff"/>
+<path d="M40,110 L200,110 L300,150 L400,150 L500,110 L580,110" fill="none" stroke="#222" stroke-width="3"/>
+<path d="M40,250 L200,250 L300,210 L400,210 L500,250 L580,250" fill="none" stroke="#222" stroke-width="3"/>
+<line x1="70" y1="150" x2="170" y2="150" stroke="#1f6fb2" stroke-width="2" marker-end="url(#b)"/>
+<line x1="70" y1="180" x2="170" y2="180" stroke="#1f6fb2" stroke-width="2" marker-end="url(#b)"/>
+<line x1="70" y1="210" x2="170" y2="210" stroke="#1f6fb2" stroke-width="2" marker-end="url(#b)"/>
+<line x1="310" y1="180" x2="390" y2="180" stroke="#1f6fb2" stroke-width="3" marker-end="url(#b)"/>
+<line x1="510" y1="180" x2="570" y2="180" stroke="#1f6fb2" stroke-width="2" marker-end="url(#b)"/>
+<text x="75" y="135" fill="#222">wide: A₁, v₁ small, P₁ high</text>
+<text x="290" y="135" fill="#222">narrow: A₂, v₂ large</text>
+<text x="290" y="125" fill="#c0392b">P₂ low</text>
+<line x1="120" y1="110" x2="120" y2="60" stroke="#222"/>
+<line x1="350" y1="150" x2="350" y2="85" stroke="#222"/>
+<rect x="110" y="60" width="20" height="50" fill="#1f6fb2" fill-opacity="0.3" stroke="#222"/>
+<rect x="340" y="110" width="20" height="40" fill="#1f6fb2" fill-opacity="0.3" stroke="#222"/>
+<line x1="340" y1="85" x2="340" y2="110" stroke="#222"/><line x1="360" y1="85" x2="360" y2="110" stroke="#222"/>
+<text x="140" y="85" fill="#222">taller column</text>
+<text x="370" y="80" fill="#222">shorter column</text>
+<text x="60" y="300" fill="#222">Continuity: A₁v₁ = A₂v₂.  Bernoulli: P₁ + ½ρv₁² = P₂ + ½ρv₂²</text>
+<text x="60" y="325" fill="#222">Fast flow in the throat means lower pressure.</text>
+</svg>

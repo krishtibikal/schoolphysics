@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs>
+
+<text x="40" y="30" fill="#222" font-size="16" font-weight="bold">Conductor</text>
+<rect x="30" y="60" width="150" height="100" fill="#9ec5e6" stroke="#222"/><rect x="30" y="140" width="150" height="100" fill="#9ec5e6" stroke="#222" opacity="0.0"/>
+<rect x="30" y="110" width="150" height="130" fill="#1f6fb2" opacity="0.55" stroke="#222"/>
+<text x="40" y="90" fill="#222">Conduction band</text><text x="40" y="230" fill="#fff">Valence band</text>
+<text x="40" y="140" fill="#fff">overlap: no gap</text>
+<text x="230" y="30" fill="#222" font-size="16" font-weight="bold">Semiconductor</text>
+<rect x="220" y="60" width="150" height="50" fill="#e8b4ae" stroke="#222"/>
+<rect x="220" y="170" width="150" height="70" fill="#1f6fb2" opacity="0.55" stroke="#222"/>
+<text x="230" y="90" fill="#222">Conduction band</text><text x="230" y="200" fill="#fff">Valence band</text>
+<line x1="340" y1="112" x2="340" y2="168" stroke="#222" marker-end="url(#a)"/><line x1="340" y1="168" x2="340" y2="112" stroke="#222" marker-end="url(#a)"/>
+<text x="230" y="145" fill="#c0392b">Eg = 1.1 eV (Si)</text>
+<text x="420" y="30" fill="#222" font-size="16" font-weight="bold">Insulator</text>
+<rect x="410" y="60" width="150" height="50" fill="#e8b4ae" stroke="#222"/>
+<rect x="410" y="210" width="150" height="30" fill="#1f6fb2" opacity="0.55" stroke="#222"/>
+<text x="420" y="90" fill="#222">Conduction band</text><text x="420" y="232" fill="#fff">Valence band</text>
+<line x1="530" y1="112" x2="530" y2="208" stroke="#222" marker-end="url(#a)"/><line x1="530" y1="208" x2="530" y2="112" stroke="#222" marker-end="url(#a)"/>
+<text x="420" y="180" fill="#c0392b">Eg = about 6 eV</text>
+<text x="30" y="280" fill="#222">Eg = 0: free carriers</text><text x="215" y="280" fill="#222">Eg ≈ 1 eV: few carriers</text><text x="405" y="280" fill="#222">Eg ≳ 5 eV: no carriers</text>
+<text x="30" y="320" fill="#222">Blue: filled with electrons. Pink: empty at 0 K.</text></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs>
+<line x1="60" y1="320" x2="560" y2="320" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/><text x="520" y="345" fill="#222">x (light-years)</text>
+<line x1="60" y1="330" x2="60" y2="20" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/><text x="70" y="24" fill="#222">t (years)</text>
+<line x1="60" y1="320" x2="60" y2="40" stroke="#1f6fb2" stroke-width="3"/>
+<text x="68" y="190" fill="#1f6fb2">Earth twin: 10 yr</text>
+<polyline points="60,320 300,180 60,40" fill="none" stroke="#c0392b" stroke-width="3"/>
+<text x="210" y="260" fill="#c0392b">Traveller, v = 0.8c (3 yr out)</text><text x="205" y="105" fill="#c0392b">(3 yr back)</text>
+<line x1="300" y1="180" x2="300" y2="320" stroke="#222" stroke-dasharray="4,4"/><text x="288" y="338" fill="#222">4 ly</text>
+<circle cx="300" cy="180" r="5" fill="#222"/><text x="312" y="176" fill="#222">turnaround (star)</text>
+<text x="300" y="60" fill="#222">Traveller ages 6 yr, Earth twin 10 yr</text>
+</svg>

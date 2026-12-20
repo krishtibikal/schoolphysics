@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#c0392b"/></marker><marker id="b" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#1f6fb2"/></marker><marker id="c" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#222"/></marker></defs>
+<text x="20" y="20" font-weight="bold" fill="#222">Hydrogen energy levels (to scale): Eₙ = −13.6 eV / n²  — emission transitions</text>
+<line x1="100" y1="320.0" x2="420" y2="320.0" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="116.0" x2="420" y2="116.0" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="78.2" x2="420" y2="78.2" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="65.0" x2="420" y2="65.0" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="58.9" x2="420" y2="58.9" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="55.6" x2="420" y2="55.6" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="48" x2="420" y2="48" stroke="#222" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="428" y="324.0" fill="#222">n = 1  (−13.6 eV)</text>
+<text x="428" y="120.0" fill="#222">n = 2  (−3.40 eV)</text>
+<text x="428" y="92" fill="#222">n = 3  (−1.51 eV)</text>
+<text x="428" y="72" fill="#222">n = 4, 5, … (−0.85 eV …)</text>
+<text x="428" y="50" fill="#222">n = ∞  (0 eV, ionized)</text>
+<line x1="130" y1="118.0" x2="130" y2="316.0" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<line x1="150" y1="80.2" x2="150" y2="316.0" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<line x1="170" y1="67.0" x2="170" y2="316.0" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<line x1="230" y1="80.2" x2="230" y2="112.0" stroke="#1f6fb2" stroke-width="2" marker-end="url(#b)"/>
+<line x1="250" y1="67.0" x2="250" y2="112.0" stroke="#1f6fb2" stroke-width="2" marker-end="url(#b)"/>
+<line x1="270" y1="60.9" x2="270" y2="112.0" stroke="#1f6fb2" stroke-width="2" marker-end="url(#b)"/>
+<line x1="330" y1="67.0" x2="330" y2="74.2" stroke="#222" stroke-width="2" marker-end="url(#c)"/>
+<line x1="350" y1="60.9" x2="350" y2="74.2" stroke="#222" stroke-width="2" marker-end="url(#c)"/>
+<text x="60" y="250" fill="#c0392b">Lyman</text><text x="50" y="266" fill="#c0392b">(UV, to n=1)</text>
+<text x="215" y="200" fill="#1f6fb2">Balmer</text><text x="198" y="216" fill="#1f6fb2">(visible, to n=2)</text>
+<text x="310" y="145" fill="#222">Paschen (IR, to n=3)</text>
+<text x="20" y="350" fill="#222">Lyman α: 121.5 nm    Hα (Balmer): 656 nm    Paschen α: 1875 nm</text></svg>

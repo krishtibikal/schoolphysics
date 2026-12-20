@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="r" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker></defs>
+<rect width="600" height="360" fill="#fff"/>
+<rect x="20" y="230" width="560" height="110" fill="#1f6fb2" fill-opacity="0.18"/>
+<line x1="20" y1="230" x2="580" y2="230" stroke="#1f6fb2" stroke-width="2"/>
+<text x="25" y="250" fill="#222">reservoir level</text>
+<line x1="130" y1="40" x2="130" y2="320" stroke="#222" stroke-width="3"/>
+<line x1="190" y1="40" x2="190" y2="320" stroke="#222" stroke-width="3"/>
+<path d="M131,110 Q160,95 189,110 L189,230 L131,230 Z" fill="#1f6fb2" fill-opacity="0.3"/>
+<path d="M131,110 Q160,95 189,110" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<line x1="230" y1="110" x2="230" y2="230" stroke="#222" marker-end="url(#r)" stroke-width="0"/>
+<line x1="215" y1="110" x2="215" y2="230" stroke="#222" stroke-dasharray="4,3"/>
+<text x="222" y="175" fill="#222">h</text>
+<text x="60" y="80" fill="#222">concave meniscus</text>
+<text x="240" y="90" fill="#222">h = 2S cos θ / (ρ g r)</text>
+<text x="400" y="200" fill="#222">Water wets glass (θ less than 90°): the</text>
+<text x="400" y="220" fill="#222">surface curves up and the liquid rises.</text>
+</svg>

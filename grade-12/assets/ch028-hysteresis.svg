@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Hysteresis loop of a ferromagnet</text>
+<line x1="80" y1="190" x2="540" y2="190" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<line x1="310" y1="340" x2="310" y2="45" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="525" y="212" fill="#222">H</text>
+<text x="322" y="60" fill="#222">B</text>
+<path d="M310,190 C340,120 400,90 470,80" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+<path d="M470,80 C400,82 340,92 310,110 C285,126 262,160 250,190 C238,230 215,290 150,300" stroke="#1f6fb2" stroke-width="2.5" fill="none"/>
+<path d="M150,300 C220,298 280,270 310,270 C340,270 360,260 380,190 C395,140 430,95 470,80" stroke="#1f6fb2" stroke-width="2.5" fill="none"/>
+<circle cx="310" cy="110" r="4" fill="#222"/>
+<text x="318" y="118" fill="#222">B_r (remanence)</text>
+<circle cx="250" cy="190" r="4" fill="#222"/>
+<text x="150" y="182" fill="#222">−H_c</text>
+<text x="360" y="320" fill="#c0392b">initial magnetisation curve</text>
+<text x="400" y="245" fill="#222">loop area = energy lost</text>
+<text x="400" y="263" fill="#222">per cycle per unit volume</text>
+</svg>

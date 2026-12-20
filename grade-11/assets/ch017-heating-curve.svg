@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 z" fill="#222"/></marker></defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="22" text-anchor="middle" font-size="16" fill="#222">Heating curve of water at constant pressure (schematic)</text>
+<line x1="70" y1="300" x2="570" y2="300" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="70" y1="300" x2="70" y2="40" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="320" y="345" text-anchor="middle" fill="#222">heat added Q</text>
+<text x="20" y="170" fill="#222" transform="rotate(-90 20 170)">temperature T</text>
+<line x1="70" y1="230" x2="560" y2="230" stroke="#aaa" stroke-dasharray="4"/><text x="62" y="234" text-anchor="end" fill="#222">0 °C</text>
+<line x1="70" y1="110" x2="560" y2="110" stroke="#aaa" stroke-dasharray="4"/><text x="62" y="114" text-anchor="end" fill="#222">100 °C</text>
+<polyline points="80,270 130,230 190,230 330,110 480,110 540,60" fill="none" stroke="#1f6fb2" stroke-width="3"/>
+<text x="100" y="275" fill="#222">ice</text>
+<text x="132" y="222" fill="#c0392b">melting</text><text x="132" y="248" fill="#c0392b">L_f</text>
+<text x="235" y="190" fill="#222">liquid water</text>
+<text x="385" y="102" fill="#c0392b">boiling,  L_v</text>
+<text x="500" y="100" fill="#222">steam</text>
+<text x="300" y="320" text-anchor="middle" fill="#222" font-size="13">slope of a sloping segment = 1/(m c); flat segments: Q = m L (T constant)</text>
+</svg>

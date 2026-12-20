@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker></defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Real battery: EMF with internal resistance</text>
+<rect x="105" y="75" width="205" height="100" fill="#f4f8fc" stroke="#1f6fb2" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="207" y="95" text-anchor="middle" fill="#1f6fb2" font-size="13">battery</text>
+<g stroke="#222" stroke-width="2.5" fill="none">
+<path d="M60,125 L140,125"/>
+<path d="M140,110 L140,140" stroke-width="5"/>
+<path d="M155,100 L155,150"/>
+<path d="M155,125 L190,125 L195,112 L205,138 L215,112 L225,138 L235,112 L240,125 L310,125"/>
+<path d="M310,125 L480,125 L480,200"/>
+<path d="M480,200 L480,210 L465,215 L495,225 L465,235 L495,245 L465,255 L480,260 L480,300"/>
+<path d="M480,300 L60,300 L60,125"/>
+</g>
+<text x="128" y="105" fill="#222" font-size="13">-</text>
+<text x="160" y="95" fill="#222" font-size="13">+</text>
+<text x="147" y="168" text-anchor="middle" fill="#222">E</text>
+<text x="215" y="105" text-anchor="middle" fill="#222">r</text>
+<text x="320" y="118" fill="#222">a</text>
+<text x="48" y="118" fill="#222">b</text>
+<text x="505" y="240" fill="#222">R</text>
+<line x1="360" y1="125" x2="420" y2="125" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<text x="390" y="112" text-anchor="middle" fill="#c0392b">I</text>
+<text x="300" y="335" text-anchor="middle" fill="#222">Terminal voltage  V = Vab = E - I r = I R</text>
+</svg>

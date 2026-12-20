@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker></defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Coulomb forces: equal and opposite, along the line joining the charges</text>
+<g fill="#222">
+<text x="20" y="70">Like charges repel</text>
+<circle cx="200" cy="110" r="20" fill="#fdecea" stroke="#c0392b" stroke-width="2"/><text x="200" y="116" text-anchor="middle" font-size="18">+</text>
+<circle cx="420" cy="110" r="20" fill="#fdecea" stroke="#c0392b" stroke-width="2"/><text x="420" y="116" text-anchor="middle" font-size="18">+</text>
+<line x1="178" y1="110" x2="110" y2="110" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<line x1="442" y1="110" x2="510" y2="110" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<text x="144" y="98" text-anchor="middle" fill="#c0392b">F on 1</text>
+<text x="476" y="98" text-anchor="middle" fill="#c0392b">F on 2</text>
+<line x1="200" y1="145" x2="420" y2="145" stroke="#222" stroke-width="1.5"/>
+<line x1="200" y1="139" x2="200" y2="151" stroke="#222"/><line x1="420" y1="139" x2="420" y2="151" stroke="#222"/>
+<text x="310" y="166" text-anchor="middle">r</text>
+<text x="20" y="215">Unlike charges attract</text>
+<circle cx="200" cy="255" r="20" fill="#eaf2fb" stroke="#1f6fb2" stroke-width="2"/><text x="200" y="261" text-anchor="middle" font-size="18">&#8722;</text>
+<circle cx="420" cy="255" r="20" fill="#fdecea" stroke="#c0392b" stroke-width="2"/><text x="420" y="261" text-anchor="middle" font-size="18">+</text>
+<line x1="226" y1="255" x2="290" y2="255" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<line x1="394" y1="255" x2="330" y2="255" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<text x="258" y="243" text-anchor="middle" fill="#c0392b">F on 1</text>
+<text x="362" y="243" text-anchor="middle" fill="#c0392b">F on 2</text>
+<line x1="200" y1="290" x2="420" y2="290" stroke="#222" stroke-width="1.5"/>
+<text x="310" y="312" text-anchor="middle">r</text>
+<text x="300" y="344" text-anchor="middle" font-size="15">F = k&#8201;|q&#8321;q&#8322;| / r&#178;  (magnitudes equal: Newton's third law)</text>
+</g></svg>

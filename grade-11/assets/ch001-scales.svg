@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="13">
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="26" text-anchor="middle" font-size="16" fill="#222">Orders of magnitude of length (metres)</text>
+<line x1="40" y1="180" x2="560" y2="180" stroke="#222" stroke-width="2"/>
+<g stroke="#222" stroke-width="1.5">
+<line x1="60" y1="172" x2="60" y2="188"/><line x1="130" y1="172" x2="130" y2="188"/><line x1="200" y1="172" x2="200" y2="188"/><line x1="270" y1="172" x2="270" y2="188"/><line x1="340" y1="172" x2="340" y2="188"/><line x1="410" y1="172" x2="410" y2="188"/><line x1="480" y1="172" x2="480" y2="188"/><line x1="550" y1="172" x2="550" y2="188"/>
+</g>
+<g fill="#222" text-anchor="middle">
+<text x="60" y="206">10⁻¹⁵</text><text x="130" y="206">10⁻¹²</text><text x="200" y="206">10⁻⁹</text><text x="270" y="206">10⁻⁶</text><text x="340" y="206">10⁻³</text><text x="410" y="206">10⁰</text><text x="480" y="206">10³</text><text x="550" y="206">10⁶</text>
+</g>
+<g fill="#1f6fb2" text-anchor="middle">
+<text x="60" y="150">proton</text><text x="130" y="120">atomic</text><text x="130" y="136">nucleus-ish</text>
+<text x="200" y="150">atom</text><text x="270" y="120">bacterium</text><text x="340" y="150">ant</text><text x="410" y="120">person</text><text x="480" y="150">mountain</text><text x="550" y="120">Earth radius</text>
+</g>
+<g stroke="#c0392b" stroke-width="1" stroke-dasharray="3,3"><line x1="60" y1="156" x2="60" y2="172"/><line x1="200" y1="156" x2="200" y2="172"/><line x1="340" y1="156" x2="340" y2="172"/><line x1="480" y1="156" x2="480" y2="172"/><line x1="130" y1="140" x2="130" y2="172"/><line x1="270" y1="126" x2="270" y2="172"/><line x1="410" y1="126" x2="410" y2="172"/><line x1="550" y1="126" x2="550" y2="172"/></g>
+<text x="300" y="260" text-anchor="middle" fill="#222">Each tick is a factor of 1000. Stated: proton ≈ 10⁻¹⁵ m, Earth radius ≈ 6.4×10⁶ m.</text>
+<text x="300" y="285" text-anchor="middle" fill="#222">Prefixes: femto (f) pico (p) nano (n) micro (µ) milli (m) kilo (k) mega (M)</text>
+</svg>

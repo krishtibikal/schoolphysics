@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect width="600" height="360" fill="#fff"/>
+<line x1="70" y1="300" x2="570" y2="300" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<line x1="70" y1="300" x2="70" y2="30" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="400" y="340">Applied force F</text>
+<text x="20" y="22">Friction force f</text>
+<polyline points="70,300 300,100" fill="none" stroke="#1f6fb2" stroke-width="3"/>
+<line x1="300" y1="100" x2="300" y2="170" stroke="#c0392b" stroke-width="2" stroke-dasharray="5,4"/>
+<polyline points="300,170 540,170" fill="none" stroke="#c0392b" stroke-width="3"/>
+<line x1="70" y1="100" x2="300" y2="100" stroke="#888" stroke-dasharray="4,4"/>
+<line x1="70" y1="170" x2="300" y2="170" stroke="#888" stroke-dasharray="4,4"/>
+<text x="8" y="105">f_s,max</text>
+<text x="30" y="175">f_k</text>
+<text x="100" y="230" fill="#1f6fb2">static: f = F (no motion)</text>
+<text x="330" y="150" fill="#c0392b">kinetic: f = μ_k N (sliding)</text>
+<text x="290" y="320">F = f_s,max = μ_s N</text>
+<circle cx="300" cy="100" r="4" fill="#222"/>
+</svg>

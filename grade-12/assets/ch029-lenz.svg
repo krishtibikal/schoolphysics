@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="sans-serif" font-size="14">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/></marker>
+<marker id="b" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker>
+</defs>
+<rect width="600" height="360" fill="#fff"/>
+<text x="300" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Lenz's law: magnet approaching a coil</text>
+<rect x="50" y="150" width="80" height="36" fill="#c0392b" stroke="#222" stroke-width="2"/>
+<rect x="130" y="150" width="80" height="36" fill="#1f6fb2" stroke="#222" stroke-width="2"/>
+<text x="85" y="174" fill="#fff" font-weight="bold">S</text>
+<text x="165" y="174" fill="#fff" font-weight="bold">N</text>
+<line x1="90" y1="215" x2="190" y2="215" stroke="#222" stroke-width="3" marker-end="url(#b)"/>
+<text x="120" y="238" fill="#222">v</text>
+<ellipse cx="360" cy="168" rx="26" ry="85" fill="none" stroke="#222" stroke-width="4"/>
+<text x="345" y="60" fill="#222">coil</text>
+<line x1="215" y1="168" x2="330" y2="168" stroke="#1f6fb2" stroke-width="2.5" marker-end="url(#b)"/>
+<text x="250" y="158" fill="#1f6fb2">B (growing)</text>
+<line x1="470" y1="168" x2="395" y2="168" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<text x="400" y="150" fill="#c0392b">B induced</text>
+<text x="400" y="200" fill="#c0392b">(opposes the increase)</text>
+<text x="40" y="300" fill="#222">Flux to the right is increasing, so the induced current makes a field</text>
+<text x="40" y="322" fill="#222">pointing left: the coil repels the approaching N pole.</text>
+</svg>
