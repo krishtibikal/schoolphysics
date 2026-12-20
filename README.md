@@ -1,5 +1,3 @@
-<p align="center"><img src="logo.svg" width="96" alt="SP logo"></p>
-
 # School Physics
 
 ### A Complete Calculus-Based Course for Grade 11 and Grade 12
@@ -33,7 +31,7 @@ For further practice, *Fundamentals of Physics* (Halliday–Resnick–Walker) is
 
 ## Read Online
 
-**Web edition:** https://schoolphysics.vercel.app — chapter index on the left, full-width chapter text on the right, with a shareable link for every chapter (for example `/grade-11/004-kinematics-2d`).
+**Web edition:** https://www.krishtibikal.com/schoolphysics — chapter index on the left, full-width chapter text on the right, with a shareable link for every chapter (for example `/grade-11/004-kinematics-2d`).
 
 ---
 
